@@ -21,5 +21,7 @@ A service may represent an application, component or team you wish to open incid
    - On **Incident Settings** select the escalation policy that you created in the above procedure.
    - Leave all other setting as it is
 1. Click on Add Service button.
+1. After the service is created, click on the service you created.
+1. On the integrations, click on the Amazon Cloudwatch and copy the integration URL
 
-
+You can use this integration URL to integrate the services to the pager duty. For, example you can use the integration url to the SNS topic subscription endpoint and so on
